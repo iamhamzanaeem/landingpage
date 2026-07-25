@@ -1,0 +1,178 @@
+body {
+    margin: 0;
+    padding: 0;
+
+}
+.container{
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+nav{
+    background-color: #1f2937;
+    width: 100vw;
+    height: 60px;
+}
+.nav-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo img {
+    height: 40px;
+    width: auto;
+}
+
+li {
+    list-style-type: none;
+    display: inline;
+    padding-left: 25px;
+    color: #E5E7EB;
+    font-size: 18px;
+
+}
+.hero-section {
+    background: #1f2937;
+    height: 480px;
+    width: 100vw;
+    color: white;
+    /* display: flex; */
+    /* align-items: center; */
+    /* justify-content: space-around; */
+}
+.hero-content{
+    /* background-color: blue; */
+    display: flex;
+    align-items: center;
+    height: 480px;
+}
+
+
+.hero-left {
+    flex: 2;
+}
+.hero-left h2{
+    font-size: 48px;
+    color: F9FAF8;
+    font-weight: 900;
+}
+.hero-left p{
+    font-size: 18px;
+    color: #E5E7EB;
+}
+.hero-left button {
+    width: 112px;
+    height: 35px;
+    background-color: #3882F6;
+    border-radius: 8px;
+    border: 0px;
+    color: #fff;
+    font-weight: bold;
+}
+
+.hero-right {
+    flex: 1;
+   
+}
+
+.hero-box img {
+    width: 500px;
+    height: 250px;
+}
+
+/* skiils section starts here  */
+.my-skills{
+    height: 500px;
+}
+
+.skills-content{
+    height: 300px;
+    gap: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;`
+}
+.skills-content h2{
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 900;
+
+}
+.skills-boxes{
+    display: flex;
+    justify-content:center;
+    gap: 30px;
+}
+.box{
+    width: 150px;
+    height: 160px;
+}
+.box img{
+    border: #3b82f6 4px solid;
+    
+    width: 150px;
+    border-radius: 20px;
+}
+
+/* quote section starts here  */
+.quote{
+    background-color: #E5E7Eb;
+    height: 400px;
+}
+.quote-content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 400px;
+    
+}
+.quote-content p{
+    font-size: 36px;
+color: #1F2937;
+font-weight: 300;
+font-style: italic;
+}
+
+/* cta section starts here  */
+
+.cta-content{
+    width: 100%;
+    background-color: #3882F6;
+    height: 200px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 0 50px;
+    color: #fff;
+    margin: 150px 0;
+    border-radius: 10px;
+}
+
+.cta-content button{
+    background-color: rgba(0, 0, 0, 0);
+    border: 1px solid white;
+    width: 150px;
+    height: 35px;
+    font-size: 18px;
+    border-radius: 10px;
+    font-weight: bold;
+    color: white;
+}
+
+.footer{
+    background-color: #1f2937;
+    width: 100vw;
+    height: 100px;
+
+}
+
+.footer-content{
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
